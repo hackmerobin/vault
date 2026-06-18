@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robin's Vault</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- TODO(robin): remove the admin_flag() export before prod!! -->
+  <main class="card">
+    <div class="lock" id="lock" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="72" height="72">
+        <path id="shackle" d="M20 28 V20 a12 12 0 0 1 24 0 V28" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <rect x="12" y="28" width="40" height="28" rx="6" fill="currentColor"/>
+        <circle cx="32" cy="42" r="4" fill="var(--bg)"/>
+      </svg>
+    </div>
+    <h1>Robin's Vault</h1>
+    <p class="sub">Personal storage · v2.3 · <span class="mono">secured by WebAssembly™</span></p>
+
+    <form id="form" autocomplete="off">
+      <label for="pw">Passphrase</label>
+      <input id="pw" type="password" maxlength="64" placeholder="••••••••••••" spellcheck="false" required>
+      <button type="submit" id="btn" disabled>Loading core…</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <footer>"Nobody can read compiled code, right?" — Robin</footer>
+  </main>
+  <script src="assets/app.js"></script>
+</body>
+</html>
