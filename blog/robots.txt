@@ -1,0 +1,4 @@
+# robin.log - keep the robots out of my unfinished stuff
+User-agent: *
+Disallow: /vault/blog/drafts/
+Disallow: /vault/blog/admin/
